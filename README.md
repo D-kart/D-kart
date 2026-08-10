@@ -2,12 +2,13 @@
 
 > **前职业投资人 · OPC-Studio 主理人 · 新晋爸爸**
 
-做过一级市场投资，看过几百份 BP；现在做独立开发者，刚迎接第一个宝宝。
+做过一级市场投资，投过几十个项目；现在是一些初创企业的联合创始人，刚迎接第一个宝宝。
 
+智能体经济的到来颠覆了我们以往的工作协同范式，AI原生的创业机会已浮现，做创新智能投资的前提是对过往效率的极致提高和原子级拆解重构。
 我把生活和工作里遇到的**重复性复杂工作流**，一个个拆成 AI Skill，让 Agent 替我跑。
 做得好用的，就开源给有同样需要的人。
 
-**我不写代码，但我相信判断力可以被固化成工具。**
+**我不会写代码，但我相信Agent Tool的能力会越来越强，我们需要保持强学习能力和足够的好奇心、放低ego、带着内在渴望、保持充沛的精力、以优秀的组织构建和调动资源能力，在这个时代留痕。**
 
 ---
 
@@ -17,7 +18,7 @@
 
 涵盖 **投资** · **路演** · **创业** · **养育** 等等……
 
-五平台兼容：Claude Skills · WorkBuddy · OpenClaw · Hermes · SkillHub。
+五平台兼容：Claude code · WorkBuddy · OpenClaw · Hermes · Codex。
 
 每个 Skill 一个独立仓库，独立迭代，独立版本。
 
@@ -77,7 +78,7 @@ investor-skill 的每条规则，都是在真实 BP 上磨出来的。
 
 ## 🛠️ 技术栈 & 工作方式
 
-- **创作平台**：Claude Code · WorkBuddy · Hermes
+- **创作平台**：Claude Code · WorkBuddy · Hermes · Codex。
 - **协作方式**：不写代码，靠 Skill + Agent 跑全链路
 - **规范**：agentskills.io 三层架构（META · ASSETS · REFERENCES）
 - **品牌**：所有 Skill 产品统一在 OPC-Studio 品牌旗下持有
@@ -88,8 +89,9 @@ investor-skill 的每条规则，都是在真实 BP 上磨出来的。
 
 - **GitHub**：[@D-kart](https://github.com/D-kart)
 - **工坊**：OPC-Studio
+- **WX**：younglicai
 - **合作方向**：AI Skill 共建 · 一级市场投资沟通 · Skill 生态探讨
 
 ---
 
-<sub>*AI 时代，用 Skill 把判断力变成可复用的工具。*</sub>
+<sub>*AI 时代，世事如棋局局新。*</sub>
